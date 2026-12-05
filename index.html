@@ -43,8 +43,8 @@ h1 em{font-style:normal;color:var(--red);text-shadow:0 0 34px rgba(224,31,47,.45
 .road{position:relative;height:260vh}
 .road .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(800px 600px at 50% 60%,rgba(224,31,47,.1),transparent 70%)}
 .road .ghost{position:absolute;font-size:clamp(64px,15vw,220px);font-weight:900;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(224,31,47,.28);white-space:nowrap;letter-spacing:.04em;user-select:none;will-change:transform}
-.road .bike{position:relative;z-index:2;width:min(64vw,480px);border-radius:24px;overflow:hidden;border:1px solid var(--line);will-change:transform}
-.road .bike img{width:100%}
+.road .bike{position:relative;z-index:2;height:min(72svh,640px);border-radius:24px;overflow:hidden;border:1px solid var(--line);will-change:transform}
+.road .bike img{height:100%;width:auto}
 .road .stripes{position:absolute;bottom:11vh;left:-50%;width:200%;height:5px;background:repeating-linear-gradient(90deg,var(--red) 0 70px,transparent 70px 140px);will-change:transform}
 .road .stripes.b{bottom:calc(11vh + 14px);height:2px;opacity:.45;background:repeating-linear-gradient(90deg,#fff 0 46px,transparent 46px 120px)}
 .road .speedo{position:absolute;top:9vh;left:0;right:0;text-align:center;pointer-events:none}
